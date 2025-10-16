@@ -1,0 +1,27 @@
+.marquee{
+    flex-wrap: wrap;
+    justify-content:;
+
+}
+.images{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    /* gap: 2px; */
+    
+}
+.images :hover{
+    transform: scale(1.1);
+    box-shadow: 5px 5px 5px grey;
+}
+.container{
+    background-color: rgb(105, 192, 207);
+    border-color: black;
+    border-radius: 20px;
+}
+.header{
+    background-color: rgb(120, 238, 146);
+    border-color:  black;
+    border-radius: 20px;
+
+}
